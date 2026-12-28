@@ -1,62 +1,55 @@
-<p align="center">
-  <img src="assets/logo.png" alt="Wander Pixels logo" width="96" height="96" />
-</p>
+<p align="center"><a href="https://wanderpx.com"><picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/valley-phone-night.svg" />
+  <source media="(max-width: 700px)" srcset="assets/valley-phone-day.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/valley-night.svg" />
+  <img src="assets/valley-day.svg" width="100%" alt="Wander Pixels: find your next cafe, momo place or day out in Nepal. A moving pixel valley with a lake, a stupa, a momo stall, a cafe and a temple, and real photos people shared pinned over them." />
+</picture></a></p>
 
 <h1 align="center">Wander Pixels</h1>
 
 <p align="center">
-  Real photos of places, plates and pages, shared by the people who took them.
-</p>
-
-<p align="center">
-  <a href="https://wpix.vercel.app"><strong>wpix.vercel.app</strong></a>
+  <strong><a href="https://wanderpx.com">Open the site</a></strong>
   ·
-  <a href="https://github.com/sahilxkhadka/wander-pixels/releases">Releases</a>
+  <a href="https://wanderpx.com/wander">Browse photos</a>
   ·
-  <a href="https://github.com/sahilxkhadka/wander-pixels/issues/new/choose">Report a bug or suggest an idea</a>
+  <a href="https://wanderpx.com/link-in-bio">Make your page</a>
+  ·
+  <a href="https://github.com/sahilxkhadka/wander-pixels/issues/new/choose">Report a bug or share an idea</a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/sahilxkhadka/wander-pixels/releases/latest"><img src="https://img.shields.io/github/v/release/sahilxkhadka/wander-pixels?label=version&color=4f8a3c" alt="Latest version" /></a>
-  <a href="https://wpix.vercel.app"><img src="https://img.shields.io/badge/live-wpix.vercel.app-4f8a3c" alt="Live site" /></a>
-</p>
+People in Nepal use Wander Pixels to share real photos of the places they've been: a rooftop cafe in Patan, a momo place with a queue out the door, a trail above Pokhara. It's free, and you can look around without an account.
 
-![The Wander Pixels home page](assets/home-laptop.jpg)
+Someone stood there and took every photo. A person checks each one before it goes up, and none of it is made with AI.
 
-## What's inside
+<img src="assets/phones.webp" width="100%" alt="Four phone screens: a find from Bhairavkunda in the Wander feed, a contributor's page with their links, a postcard from Chiya Bagaan in Sinamangal, and past weekly challenges with their winners" />
 
-**Wander** is a feed of finds: places, eateries and books, each a real photo with a few words.
+<p align="center"><sub>The feed, a contributor's page, a postcard and the weekly challenges</sub></p>
 
-- Share a find with up to five photos, then reorder them and pick the cover. Every find is reviewed before it goes live.
-- Search, filter by kind and tag, and rate finds with stars.
-- Every contributor gets a profile at `/@username`: a link-in-bio page with their socials and finds, which they can embed on their own site.
-- Streaks, points and a daily leaderboard for contributors.
-- Sign in with Google or an email address.
+## What you can do there
 
-**Postcards** tells longer stories of cafe and restaurant visits, part by part, with a card to download.
+| | |
+| :-- | :-- |
+| **[Wander](https://wanderpx.com/wander)** | Browse finds from all over Nepal, search and filter them, and rate them with stars. Share your own with up to five photos each. |
+| **[Your page](https://wanderpx.com/link-in-bio)** | A free link in bio at `wanderpx.com/@you`, with your photos on it. Up to 100 links in collections, product cards, WhatsApp bookings, a QR code to print, and counts of visits and taps. You can bring your links over from Linktree. |
+| **[Weekly challenges](https://wanderpx.com/wander/challenges)** | A new photo theme every week. Three days to enter, four to vote, and the top three win points for the leaderboard. |
+| **[Postcards](https://wanderpx.com/postcards)** | Longer stories from cafes, places and books, told part by part. |
+| **[Jobs](https://wanderpx.com/jobs)** | Work in tea shops, cafes, restaurants and hotels around Kathmandu, with the hours, the area and the pay in plain sight. |
+| **[Blog](https://wanderpx.com/blog)** | Guides such as [places to visit in Kathmandu Valley](https://wanderpx.com/blog/places-to-visit-in-kathmandu) and [every kind of momo in Nepal](https://wanderpx.com/blog/types-of-momo-in-nepal). |
 
-**The reading diary** keeps track of the books along the way.
+## How it's built
 
-![The Wander feed](assets/wander-laptop.jpg)
+[Next.js](https://nextjs.org) and React with TypeScript and Tailwind CSS, on [Supabase](https://supabase.com) and [Vercel](https://vercel.com).
 
-<p align="center">
-  <img src="assets/home-phone.jpg" alt="The home page on a phone" width="300" />
-  &nbsp;&nbsp;
-  <img src="assets/wander-phone.jpg" alt="The Wander feed on a phone" width="300" />
-</p>
-
-## Releases
-
-Every version is listed under [Releases](https://github.com/sahilxkhadka/wander-pixels/releases), with what changed. Versions follow [Semantic Versioning](https://semver.org): a fix bumps the last number, a new feature the middle one.
-
-## Feedback
-
-Found a bug or have an idea? [Open an issue](https://github.com/sahilxkhadka/wander-pixels/issues/new/choose). Please don't post passwords, codes or other account details in an issue.
+The valley on top is the site's own home page. It is drawn pixel by pixel in code, by day for the light theme and by night for the dark one, and it moves with CSS alone. The four finds over it are real ones.
 
 ## About this repo
 
-The app's source code is private. This repo holds its releases, issues and feedback.
+The app's source code is private. This repo is its public front: what the site is, and a place for bugs and ideas.
 
-Built with [Next.js](https://nextjs.org), [Supabase](https://supabase.com) and [Vercel](https://vercel.com).
+Found something broken, or missing something? [Open an issue](https://github.com/sahilxkhadka/wander-pixels/issues/new/choose). Please leave out passwords, codes and other account details.
+
+---
+
+Made by [Sahil Khadka](https://www.sahilkhadka.com.np) in Kathmandu. See also [Wander Ghar](https://github.com/sahilxkhadka/wander-ghar), [Wander Chats](https://github.com/sahilxkhadka/wander-chats) and [Wander Jobs](https://github.com/sahilxkhadka/wander-jobs).
 
 © 2026 Sahil Khadka. All rights reserved. The photos belong to the people who took them.

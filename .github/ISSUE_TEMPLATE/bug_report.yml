@@ -26,7 +26,7 @@ body:
     attributes:
       label: Page
       description: The address of the page, if you have it.
-      placeholder: https://wpix.vercel.app/wander
+      placeholder: https://wanderpx.com/wander
   - type: dropdown
     id: device
     attributes:
